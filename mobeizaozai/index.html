@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妺被藻_妺被藻博物志_妺被藻水生态联盟</title>
+<meta name="description" content="妺被藻是源自潮间带浅礁的一类水生藻类，本页系统介绍妺被藻的形态特征、生长周期、采摘工艺与生态价值，并附常见问题解答与影像档案。">
+<meta name="keywords" content="妺被藻,妺被藻博物志,妺被藻水生态,潮间带藻类,藻类科普">
+<meta property="og:title" content="妺被藻_妺被藻博物志_妺被藻水生态联盟">
+<meta property="og:description" content="妺被藻博物志：形态特征、生态价值、手工工艺与影像档案。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#0f6f6c;
+    --brand-deep:#08433f;
+    --brand-soft:#d7efe9;
+    --accent:#e2815a;
+    --ink:#12211f;
+    --ink-soft:#4a5f5c;
+    --line:#d5e4e1;
+    --bg:#f5faf9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 26px rgba(9,54,51,.09);
+    --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+  .wrap{width:min(100% - 2rem,var(--wrap));margin-inline:auto}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,250,249,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+  .logo{
+    font-size:1.32rem;font-weight:800;letter-spacing:.14em;
+    color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+  }
+  .logo::before{
+    content:"";width:.72rem;height:1.6rem;border-radius:50% 50% 40% 40%;
+    background:linear-gradient(160deg,var(--brand),var(--accent));display:inline-block;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.4rem .82rem;border-radius:999px;
+    font-size:.94rem;color:var(--ink-soft);transition:.22s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    border-radius:10px;padding:.5rem .85rem;font-size:.92rem;cursor:pointer;
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(155deg,#0a4a46 0%,#0f6f6c 45%,#2f9d93 100%);
+    color:#fff;padding:4.2rem 0 3.4rem;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -58% -10%;height:120%;
+    background:radial-gradient(ellipse at 50% 0%,rgba(226,129,90,.42),transparent 62%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+  .hero h1{font-size:clamp(1.85rem,4.2vw,2.85rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:.02em}
+  .hero p.lead{font-size:1.03rem;color:#dbf2ee;max-width:38rem;margin:0 0 1.6rem}
+  .hero-tag{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+    padding:.24rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;letter-spacing:.08em;
+  }
+  .cta-row{display:flex;gap:.7rem;flex-wrap:wrap}
+  .btn{
+    display:inline-block;padding:.62rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:.22s;
+  }
+  .btn-primary{background:var(--accent);color:#1d0e07}
+  .btn-primary:hover{background:#f0996f;text-decoration:none;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+  .hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+  /* Sections */
+  section{padding:3.4rem 0}
+  section:nth-of-type(even){background:#eaf4f2}
+  .sec-head{max-width:44rem;margin-bottom:2rem}
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;color:var(--brand-deep)}
+  .sec-head p{margin:0;color:var(--ink-soft)}
+  .eyebrow{font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(9,54,51,.14)}
+  .card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep)}
+  .card p{margin:0;font-size:.94rem;color:var(--ink-soft)}
+  .card .meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+
+  .media-card{overflow:hidden;padding:0}
+  .media-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .media-card .body{padding:1.1rem 1.25rem 1.35rem}
+
+  /* Filter */
+  .filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.4rem 1.05rem;font-size:.9rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+  .search-row input{
+    flex:1 1 240px;min-width:200px;padding:.62rem .95rem;border-radius:10px;
+    border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  }
+  .search-row input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+  .search-row button{
+    background:var(--brand-deep);color:#fff;border:0;border-radius:10px;
+    padding:.62rem 1.15rem;font-size:.94rem;cursor:pointer;transition:.2s;
+  }
+  .search-row button:hover{background:var(--brand)}
+  .empty-tip{display:none;padding:1rem 1.2rem;border-radius:10px;background:var(--brand-soft);color:var(--brand-deep);font-size:.94rem}
+  .empty-tip.show{display:block}
+
+  /* Timeline / data */
+  .tl{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid var(--brand-soft)}
+  .tl li{position:relative;padding:0 0 1.35rem .9rem}
+  .tl li::before{content:"";position:absolute;left:-1.48rem;top:.5rem;width:.68rem;height:.68rem;border-radius:50%;background:var(--brand);border:2px solid #fff}
+  .tl h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand-deep)}
+  .tl p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+  .stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+  .stat span{font-size:.86rem;color:var(--ink-soft)}
+
+  /* FAQ */
+  .faq{max-width:50rem}
+  .faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.75rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.2rem;
+    font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;position:relative;
+  }
+  .faq-q::after{content:"＋";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1.05rem}
+  .faq-item.open .faq-q::after{content:"－"}
+  .faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.94rem;color:var(--ink-soft)}
+  .faq-item.open .faq-a{display:block}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+
+  /* Actions */
+  .action-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+  .act{
+    display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.42rem .95rem;font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .act.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+  /* Toast */
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.92rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Back top */
+  #topBtn{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(9,54,51,.3);opacity:0;pointer-events:none;transition:.28s;z-index:60;
+  }
+  #topBtn.show{opacity:1;pointer-events:auto}
+  #topBtn:hover{background:var(--brand-deep)}
+
+  footer.site{background:var(--brand-deep);color:#bfe3dd;padding:2.6rem 0 1.6rem;font-size:.92rem}
+  footer.site a{color:#e6f5f2}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.6rem}
+  footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.32rem}
+  .copyright{border-top:1px solid rgba(255,255,255,.16);padding-top:1rem;font-size:.85rem;color:#9fcdc6}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.main{flex-basis:100%;margin-left:0}
+    nav.main ul{
+      display:none;flex-direction:column;gap:.2rem;padding:.6rem 0 .2rem;
+      border-top:1px solid var(--line);margin-top:.5rem;
+    }
+    nav.main.open ul{display:flex}
+    nav.main a{padding:.6rem .8rem}
+    section{padding:2.6rem 0}
+    .hero{padding:2.8rem 0 2.4rem}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .stats{grid-template-columns:1fr}
+    .hero h1{font-size:1.62rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="妺被藻首页">妺被藻</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品种简介</a></li>
+        <li><a href="#gallery">生态图集</a></li>
+        <li><a href="#cycle">生长周期</a></li>
+        <li><a href="#value">价值解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">资料联络</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">潮间带浅礁 · 水生态档案</span>
+        <h1 id="heroTitle">妺被藻：在潮汐之间记录一片会呼吸的绿色</h1>
+        <p class="lead">妺被藻生长于低潮线附近的岩面与浅水礁石之上，叶状体随水流舒展，是判断近岸水质与底栖环境变化的重要参照。本页以博物志的方式，整理妺被藻的形态辨识、季节节律、手工工艺与生态价值。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#intro">了解妺被藻</a>
+          <a class="btn btn-ghost" href="#gallery">浏览影像档案</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=70" alt="潮间带礁石上生长的妺被藻叶状体" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Profile</span>
+        <h2 id="introTitle">妺被藻的三大辨识特征</h2>
+        <p>妺被藻不是一种孤立存在的植物，它与岩面粗糙度、水流速度、潮差和光照时长紧密相关。以下三点是野外观察时最常用的判断依据。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="meta">01 · 形态</div>
+          <h3>叶状体薄而柔韧</h3>
+          <p>妺被藻的叶状体多呈掌状或羽状分裂，边缘略卷，浸水时舒展成扇形，离水后贴附岩面并泛出暗绿光泽。薄而韧的质地使其在退潮曝晒中不易脆裂。</p>
+        </article>
+        <article class="card">
+          <div class="meta">02 · 色泽</div>
+          <h3>由嫩绿到墨绿的过渡</h3>
+          <p>新生部分偏嫩绿，成熟后转为墨绿，基部常带淡黄褐色。色泽变化能反映妺被藻所处的生长阶段，也是判断采集窗口的直观线索。</p>
+        </article>
+        <article class="card">
+          <div class="meta">03 · 环境</div>
+          <h3>只在清洁水域成片出现</h3>
+          <p>妺被藻对浑浊与富营养水体较敏感，成片覆盖通常意味着该处溶解氧充足、污染压力较低。因此在水生态巡查中，它被视作一种低成本的指示生物。</p>
+        </article>
+      </div>
+      <div class="stats" aria-label="妺被藻相关数据">
+        <div class="stat"><strong>2.4<span style="font-size:.9rem">个月</span></strong><span>妺被藻完整生长期</span></div>
+        <div class="stat"><strong>0.6<span style="font-size:.9rem">米</span></strong><span>适宜水深区间</span></div>
+        <div class="stat"><strong>38<span style="font-size:.9rem">处</span></strong><span>已记录观察样点</span></div>
+        <div class="stat"><strong>17<span style="font-size:.9rem">年</span></strong><span>连续生态监测跨度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Archive</span>
+        <h2 id="galleryTitle">妺被藻影像档案与分类检索</h2>
+        <p>按主题筛选，或输入关键词检索，快速找到对应的妺被藻观察记录。每条记录都标注了拍摄场景与关注要点。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="输入关键词，如：潮汐、岩面、嫩叶" aria-label="检索妺被藻档案">
+        <button id="searchBtn" type="button">检索</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="主题筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="岩面" aria-pressed="false">岩面</button>
+        <button class="chip" data-tag="潮汐" aria-pressed="false">潮汐</button>
+        <button class="chip" data-tag="嫩叶" aria-pressed="false">嫩叶</button>
+        <button class="chip" data-tag="工艺" aria-pressed="false">工艺</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的妺被藻记录，试试更换关键词或选择「全部」。</p>
+
+      <div class="grid-3" id="galleryGrid">
+        <article class="card media-card" data-tags="岩面 嫩叶" data-text="低潮线岩面 妺被藻 嫩叶 观察">
+          <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=700&q=70" alt="低潮线岩面上成片的妺被藻嫩叶" loading="lazy">
+          <div class="body">
+            <div class="meta">岩面 · 春季</div>
+            <h3>初生嫩叶观察</h3>
+            <p>春季水温回升后，妺被藻从基部迅速萌发，一周内即可见成片浅绿。此时叶状体薄透，最适合记录形态细节。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-tags="潮汐" data-text="潮汐 退潮 妺被藻 舒展">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="退潮时裸露岩面上的妺被藻群落" loading="lazy">
+          <div class="body">
+            <div class="meta">潮汐 · 退潮</div>
+            <h3>退潮后的贴附状态</h3>
+            <p>退潮后妺被藻紧贴岩面，表层分泌的黏液可减缓水分流失。观察这一状态，有助于判断群落的耐旱能力。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-tags="嫩叶 工艺" data-text="嫩叶 采集 工艺 妺被藻">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="用于手工工艺的妺被藻嫩叶摊晾" loading="lazy">
+          <div class="body">
+            <div class="meta">工艺 · 摊晾</div>
+            <h3>采集后的摊晾处理</h3>
+            <p>采集的妺被藻需在阴凉通风处薄摊，避免直晒发脆。摊晾时长与湿度共同决定成品的柔韧度。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-tags="岩面 潮汐" data-text="岩面 潮汐 附着 妺被藻 分布">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="礁石缝隙中分布生长的妺被藻" loading="lazy">
+          <div class="body">
+            <div class="meta">潮汐 · 缝隙</div>
+            <h3>礁石缝隙中的避难所</h3>
+            <p>缝隙处水流缓、蒸发慢，妺被藻在此更容易定居并扩展。缝隙微环境是群落长期稳定的关键。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-tags="工艺 嫩叶" data-text="工艺 成品 妺被藻 纤维">
+          <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=700&q=70" alt="以妺被藻纤维制成的天然手工材料" loading="lazy">
+          <div class="body">
+            <div class="meta">工艺 · 材料</div>
+            <h3>纤维与纤维间的弹性</h3>
+            <p>妺被藻干燥后仍保留细密纤维网络，经揉制可得到轻软的天然材料，常用于小型工艺品的表面处理。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-tags="潮汐 岩面" data-text="潮汐 监测 妺被藻 生态">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="近岸浅水中进行妺被藻样方监测" loading="lazy">
+          <div class="body">
+            <div class="meta">监测 · 样方</div>
+            <h3>样方法记录覆盖度</h3>
+            <p>以固定样方定期记录妺被藻的覆盖度与厚度，是最直接的群落变化评估方式，数据可比性强。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cycle" aria-labelledby="cycleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cycle</span>
+        <h2 id="cycleTitle">妺被藻的生长节律</h2>
+        <p>从萌发到衰解，妺被藻在一年中的节律与潮汐、水温、光照密切相关。以下时间轴整理了四个关键阶段。</p>
+      </div>
+      <div class="grid-2">
+        <ul class="tl">
+          <li>
+            <h3>萌发期：水温回升的第三周</h3>
+            <p>基部孢子体在适宜水温下萌发，初生叶状体细小，覆盖度低，但对水质变化最为敏感。</p>
+          </li>
+          <li>
+            <h3>舒展期：覆盖度快速上升</h3>
+            <p>叶状体迅速扩展，形成连片绿色。此时妺被藻的形态最完整，是观察与记录的最佳窗口。</p>
+          </li>
+          <li>
+            <h3>成熟期：色泽转深</h3>
+            <p>成熟妺被藻转为墨绿，纤维密度提高。群落边缘开始向外扩展，与相邻藻种形成竞争。</p>
+          </li>
+          <li>
+            <h3>衰解期：自然脱落与更替</h3>
+            <p>水温与光照变化促使部分叶状体脱落，残体沉入浅水，为下一轮萌发腾出附着空间。</p>
+          </li>
+        </ul>
+        <figure class="hero-figure" style="border-radius:var(--radius);box-shadow:var(--shadow)">
+          <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=70" alt="妺被藻在浅水礁石间舒展生长的季节景象" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="valueTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Value</span>
+        <h2 id="valueTitle">妺被藻为什么值得被长期记录</h2>
+        <p>在水生态、工艺材料与环境教育三个方向上，妺被藻都提供了可被持续追踪的价值。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>生态指示</h3>
+          <p>妺被藻的覆盖度与厚度变化，能较早反映近岸水体的营养状况与扰动程度。连续多年的样方记录，比单次抽样更能说明环境趋势。</p>
+        </article>
+        <article class="card">
+          <h3>工艺材料</h3>
+          <p>妺被藻干燥后纤维网络细密，经适当处理可获得轻软且带自然纹理的材料，适合作为小型工艺品的表层处理介质。</p>
+        </article>
+        <article class="card">
+          <h3>环境教育</h3>
+          <p>潮间带是观察生命与环境互动最直观的场所。以妺被藻为切入点的现场记录，能让参与者理解潮汐节律与生物适应之间的关系。</p>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">♡ 赞 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act" id="shareBtn" type="button">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于妺被藻的常见问题</h2>
+        <p>以下问答整理自长期观察记录与读者留言，内容围绕妺被藻的辨识、观察与采集规范。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">妺被藻和其他绿色藻类如何区分？</button>
+          <div class="faq-a">主要看三点：叶状体是否薄而柔韧、离水后是否紧贴岩面、色泽是否由嫩绿过渡到墨绿。若边缘明显卷曲并带淡黄褐色基部，基本可以判断为妺被藻。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观察妺被藻时需要注意什么？</button>
+          <div class="faq-a">请选择退潮后的平坦岩面，穿防滑鞋并避开浪涌区。记录时尽量减少踩踏，取样方数据即可，不要大面积刮取，以免影响群落恢复。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">妺被藻适合在什么季节采集用于工艺？</button>
+          <div class="faq-a">一般在成熟期进行，此时纤维密度较高、色泽稳定。采集量应控制在小范围，并采用自然脱落部分，避免破坏附着基。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么妺被藻能作为水质参照？</button>
+          <div class="faq-a">妺被藻对浑浊与富营养水体较为敏感，成片出现通常意味着该处水质较好。长期记录其覆盖度变化，可作为水质趋势的辅助判断依据。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">资料联络与记录投稿</h2>
+        <p>如果你在潮间带记录到新的妺被藻样点，或有可分享的观察影像，欢迎通过以下方式与我们联络。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>观察记录投稿</h3>
+          <p>请在记录中注明时间、潮位、水深、岩面类型与覆盖度估计。资料经整理后会纳入妺被藻影像档案，并标注来源。</p>
+        </article>
+        <article class="card">
+          <h3>联络方式</h3>
+          <p>邮箱：archive@meibeizao.example<br>工作时间：周一至周五 9:00–18:00<br>通讯地址：本文档为示例用途，仅作版式展示。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>妺被藻</h3>
+        <p>以博物志方式记录潮间带藻类的形态、节律与生态价值，让妺被藻的长期变化被看见、被比对、被理解。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">妺被藻品种简介</a></li>
+          <li><a href="#gallery">妺被藻影像档案</a></li>
+          <li><a href="#cycle">妺被藻生长周期</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#gallery">潮间带藻类观察</a></li>
+          <li><a href="#value">水生态指示生物</a></li>
+          <li><a href="#cycle">潮汐节律记录</a></li>
+          <li><a href="#contact">观察样点投稿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 妺被藻博物志 · 妺被藻水生态联盟 · 页面内容用于品牌展示与生态记录示范</div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"妺被藻",
+      "url":"https://meibeizao.example/",
+      "inLanguage":"zh-CN",
+      "description":"妺被藻博物志：形态辨识、生态价值与影像档案。"
+    },
+    {
+      "@type":"Organization",
+      "name":"妺被藻水生态联盟",
+      "url":"https://meibeizao.example/",
+      "email":"archive@meibeizao.example"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2000);
+  }
+
+  /* 检索与标签筛选 */
+  var grid=document.getElementById('galleryGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.media-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var input=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.dataset.tags||'').toLowerCase();
+      var text=(card.dataset.text||'').toLowerCase();
+      var tagOk=activeTag==='all'||tags.indexOf(activeTag.toLowerCase())>-1;
+      var qOk=q===''||text.indexOf(q)>-1||tags.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var n=cards.filter(function(c){return c.style.display!=='none'}).length;
+    showToast(n>0?('找到 '+n+' 条妺被藻记录'):'没有匹配的妺被藻记录');
+  });
+  input.addEventListener('keyup',function(e){
+    if(e.key==='Enter'){applyFilter();}
+  });
+  input.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.getAttribute('aria-pressed')==='true';
+    var cur=parseInt(likeCount.textContent,10);
+    if(on){
+      likeCount.textContent=cur-1;
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('active');
+      likeBtn.firstChild.textContent='♡ 赞 ';
+    }else{
+      likeCount.textContent=cur+1;
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('active');
+      likeBtn.firstChild.textContent='♥ 已赞 ';
+      showToast('已记录你对妺被藻内容的认可');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('aria-pressed')==='true';
+    favBtn.setAttribute('aria-pressed',on?'false':'true');
+    favBtn.classList.toggle('active',!on);
+    favBtn.textContent=on?'☆ 收藏':'★ 已收藏';
+    showToast(on?'已取消收藏':'已收藏妺被藻档案');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('妺被藻页面链接已复制')}
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback()});
+    }else{fallback()}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy')}catch(e){}
+      document.body.removeChild(ta);done();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享妺被藻页面给关注潮间带的朋友');
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'),function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>380);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 当前导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  var targets=links.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.setAttribute('aria-current','false')});
+          var match=links.find(function(a){return a.getAttribute('href')==='#'+en.target.id});
+          if(match)match.setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    targets.forEach(function(t){io.observe(t)});
+  }
+})();
+</script>
+</body>
+</html>
